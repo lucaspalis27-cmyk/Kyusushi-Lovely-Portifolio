@@ -1,0 +1,347 @@
+<!DOCTYPE html><html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kyusushi | Minecraft Server Developer</title><style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#0f0f0f;
+    color:white;
+    line-height:1.6;
+}
+
+.background{
+    position:fixed;
+    inset:0;
+    background:
+    linear-gradient(rgba(0,0,0,.75),rgba(0,0,0,.85)),
+    url('background.jpg') center/cover no-repeat;
+    z-index:-1;
+}
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 8%;
+    background:rgba(0,0,0,.4);
+    backdrop-filter:blur(10px);
+    position:sticky;
+    top:0;
+    z-index:100;
+}
+
+.logo{
+    color:#ffaa00;
+    font-size:1.7rem;
+    font-weight:700;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    gap:25px;
+}
+
+nav a{
+    text-decoration:none;
+    color:white;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#ffaa00;
+}
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+}
+
+.hero{
+    min-height:85vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+
+.hero h1{
+    font-size:4rem;
+    margin-bottom:15px;
+}
+
+.hero span{
+    color:#ffaa00;
+}
+
+.hero p{
+    max-width:700px;
+    color:#d6d6d6;
+    font-size:1.2rem;
+    margin-bottom:25px;
+}
+
+.btn{
+    display:inline-block;
+    padding:14px 30px;
+    background:#ffaa00;
+    color:#111;
+    text-decoration:none;
+    border-radius:6px;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.btn:hover{
+    transform:translateY(-3px);
+    background:#ffc44d;
+}
+
+section{
+    padding:80px 0;
+}
+
+.section-title{
+    text-align:center;
+    color:#ffaa00;
+    margin-bottom:40px;
+    font-size:2.3rem;
+}
+
+.card{
+    background:rgba(255,255,255,.05);
+    border:1px solid rgba(255,255,255,.1);
+    padding:25px;
+    border-radius:10px;
+    backdrop-filter:blur(10px);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+    border-color:#ffaa00;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:25px;
+}
+
+.card h3{
+    margin-bottom:15px;
+}
+
+.tag{
+    display:inline-block;
+    margin-top:12px;
+    margin-right:8px;
+    padding:5px 10px;
+    border-radius:5px;
+    background:rgba(255,170,0,.15);
+    color:#ffaa00;
+    font-size:.85rem;
+}
+
+.contact-box{
+    max-width:500px;
+    margin:auto;
+    text-align:center;
+}
+
+footer{
+    text-align:center;
+    padding:30px;
+    background:rgba(0,0,0,.5);
+    color:#aaa;
+}
+
+@media(max-width:768px){
+
+nav{
+    flex-direction:column;
+    gap:15px;
+}
+
+.hero h1{
+    font-size:2.7rem;
+}
+
+.hero p{
+    font-size:1rem;
+}
+
+}
+</style></head><body><div class="background"></div><nav>
+    <div class="logo">Kyusushi Dev</div><ul>
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#contact">Contact</a></li>
+</ul>
+
+</nav><div class="container"><section class="hero"><h1>Hello, I'm <span>Kyusushi</span></h1>
+
+<p>
+    Minecraft Server Developer specializing in server optimization,
+    Skript development, plugin configuration, custom gameplay systems,
+    and performance troubleshooting.
+</p>
+
+<a href="#contact" class="btn">Hire Me</a>
+
+</section><section id="about"><h2 class="section-title">About Me</h2>
+
+<div class="card">
+    <p>
+        My name is <strong>Kyusushi</strong> and my Minecraft IGN is
+        <strong>ryuuukasou</strong>. I have over <strong>8 months of experience</strong>
+        developing and managing Minecraft servers.
+
+        I specialize in Paper, Purpur, Folia, Bukkit, Spigot, and
+        other plugin-supported server software. I can identify lag,
+        bugs, plugin conflicts, and performance issues, then quickly
+        optimize and resolve them to ensure smooth gameplay.
+
+        My goal is to create stable, optimized, and enjoyable
+        Minecraft server experiences for communities of all sizes.
+    </p>
+</div>
+
+</section><section id="skills"><h2 class="section-title">Core Skills</h2>
+
+<div class="grid">
+
+    <div class="card">
+        <h3>Server Optimization</h3>
+
+        <p>
+            Performance tuning, lag investigation,
+            TPS optimization, plugin troubleshooting,
+            and server stability improvements.
+        </p>
+
+        <span class="tag">Paper</span>
+        <span class="tag">Purpur</span>
+        <span class="tag">Folia</span>
+    </div>
+
+    <div class="card">
+        <h3>Skript Development</h3>
+
+        <p>
+            Custom Skripts, gameplay mechanics,
+            economy systems, GUIs, PvP features,
+            and unique server functionality.
+        </p>
+
+        <span class="tag">Skript</span>
+        <span class="tag">SkBee</span>
+        <span class="tag">DeluxeMenus</span>
+    </div>
+
+    <div class="card">
+        <h3>Plugin Configuration</h3>
+
+        <p>
+            Plugin setup, balancing, customization,
+            permissions, economy integration,
+            and server management.
+        </p>
+
+        <span class="tag">Bukkit</span>
+        <span class="tag">Spigot</span>
+        <span class="tag">Plugins</span>
+    </div>
+
+</div>
+
+</section><section id="services"><h2 class="section-title">Services</h2>
+
+<div class="grid">
+
+    <div class="card">
+        <h3>Economy Servers</h3>
+        <p>
+            Complete economy server setup with custom
+            progression, shops, and gameplay systems.
+        </p>
+    </div>
+
+    <div class="card">
+        <h3>PvP & FFA Servers</h3>
+        <p>
+            Fast-paced PvP experiences with custom
+            mechanics, kits, arenas, and balancing.
+        </p>
+    </div>
+
+    <div class="card">
+        <h3>Hunger Games Servers</h3>
+        <p>
+            Arena creation, chest systems,
+            matchmaking, and game management.
+        </p>
+    </div>
+
+    <div class="card">
+        <h3>Custom Skripts</h3>
+        <p>
+            Custom commands, GUIs, economy features,
+            bounties, events, and unique gameplay.
+        </p>
+    </div>
+
+    <div class="card">
+        <h3>Bug Fixing</h3>
+        <p>
+            Find and resolve server bugs,
+            plugin issues, crashes, and conflicts.
+        </p>
+    </div>
+
+    <div class="card">
+        <h3>Lag Removal</h3>
+        <p>
+            Diagnose lag sources and optimize
+            server performance for smoother gameplay.
+        </p>
+    </div>
+
+</div>
+
+</section><section id="contact"><h2 class="section-title">Contact Me</h2>
+
+<div class="card contact-box">
+
+    <p><strong>Developer Name:</strong> Kyusushi</p>
+    <p><strong>Minecraft IGN:</strong> ryuuukasou</p>
+    <p><strong>Discord:</strong> Kyusushi12</p>
+
+    <br>
+
+    <p>
+        Looking for a Minecraft server developer,
+        server optimization expert, or custom Skript creator?
+        Feel free to contact me on Discord.
+    </p>
+
+</div>
+
+</section></div><footer>
+    © 2026 Kyusushi. Not affiliated with Mojang Studios or Microsoft.
+</footer></body>
+            </html>
