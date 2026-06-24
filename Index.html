@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kyusushi | Minecraft Developer</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+font-family:Poppins,sans-serif;color:#fff;background:#080b16;overflow-x:hidden
+}
+.bg{
+position:fixed;inset:0;
+background:
+radial-gradient(circle at 20% 20%,rgba(139,92,246,.25),transparent 35%),
+radial-gradient(circle at 80% 70%,rgba(34,211,238,.20),transparent 35%),
+linear-gradient(135deg,#080b16,#0f172a,#111827);
+z-index:-2;
+}
+.bigtext{
+position:fixed;top:15%;left:50%;transform:translateX(-50%);
+font-size:12vw;font-weight:800;opacity:.03;pointer-events:none
+}
+nav{
+position:fixed;top:15px;left:50%;transform:translateX(-50%);
+width:min(1100px,92%);padding:16px 24px;
+display:flex;justify-content:space-between;align-items:center;
+background:rgba(255,255,255,.05);backdrop-filter:blur(16px);
+border:1px solid rgba(255,255,255,.08);border-radius:20px;z-index:100
+}
+.logo{font-weight:800;background:linear-gradient(90deg,#60a5fa,#8b5cf6);-webkit-background-clip:text;color:transparent}
+nav a{color:#fff;text-decoration:none;margin-left:18px}
+.hero{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:100px 6%}
+.wrap{max-width:1200px;width:100%;display:grid;grid-template-columns:1.2fr .8fr;gap:30px}
+.glass{background:rgba(255,255,255,.05);backdrop-filter:blur(18px);border:1px solid rgba(255,255,255,.08);border-radius:24px}
+.left{padding:40px}
+.small{color:#60a5fa;letter-spacing:3px}
+h1{font-size:clamp(3rem,7vw,6rem);line-height:1}
+.gradient{background:linear-gradient(90deg,#60a5fa,#8b5cf6,#22d3ee);-webkit-background-clip:text;color:transparent}
+.btn{display:inline-block;margin-top:20px;padding:14px 28px;border-radius:999px;text-decoration:none;color:white;background:linear-gradient(90deg,#60a5fa,#8b5cf6)}
+.right{display:flex;align-items:center;justify-content:center;padding:30px}
+.skin{
+width:320px;height:420px;border-radius:24px;
+background:linear-gradient(135deg,#60a5fa22,#8b5cf622);
+display:flex;align-items:center;justify-content:center;
+font-size:8rem
+}
+section{padding:80px 6%}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px;max-width:1200px;margin:auto}
+.card{padding:25px}
+.card:hover{transform:translateY(-6px);transition:.3s}
+.title{text-align:center;font-size:2.5rem;margin-bottom:35px}
+.stat{font-size:3rem;color:#60a5fa;font-weight:800}
+.music{max-width:1200px;margin:auto;padding:25px}
+footer{text-align:center;padding:40px;color:#94a3b8}
+@media(max-width:900px){
+.wrap{grid-template-columns:1fr}
+.skin{width:250px;height:300px}
+}
+</style>
+</head>
+<body>
+<div class="bg"></div>
+<div class="bigtext">KYUSUSHI</div>
+
+<nav>
+<div class="logo">KYUSUSHI DEV</div>
+<div>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#contact">Contact</a>
+</div>
+</nav>
+
+<section class="hero">
+<div class="wrap">
+<div class="glass left">
+<p class="small">MINECRAFT SERVER DEVELOPER</p>
+<h1>Hello, I'm <span class="gradient">Kyusushi67</span></h1>
+<h2 id="typing">Minecraft Developer</h2>
+<br>
+<p>Specializing in Skript development, server optimization, plugin configuration, custom gameplay systems and performance troubleshooting.</p>
+<a class="btn" href="#contact">Hire Me</a>
+</div>
+<div class="glass right">
+<div class="skin">⛏️</div>
+</div>
+</div>
+</section>
+
+<section id="about">
+<h2 class="title">About Me</h2>
+<div class="grid">
+<div class="glass card">
+<h3>Who Am I?</h3>
+<p>My name is Kyusushi and my Minecraft IGN is ryuuukasou. I have 8+ months of experience working with Minecraft servers, configurations and custom gameplay systems.</p>
+</div>
+<div class="glass card">
+<h3>Developer Profile</h3>
+<p>Paper, Purpur, Folia, Bukkit, Spigot, Skript, DeluxeMenus, LuckPerms and optimization.</p>
+</div>
+</div>
+</section>
+
+<section>
+<div class="grid">
+<div class="glass card"><div class="stat">8+</div>Months Experience</div>
+<div class="glass card"><div class="stat">50+</div>Configurations</div>
+<div class="glass card"><div class="stat">100%</div>Dedication</div>
+</div>
+</section>
+
+<section id="skills">
+<h2 class="title">Core Skills</h2>
+<div class="grid">
+<div class="glass card"><h3>Server Optimization</h3><p>TPS fixes, lag reduction and performance tuning.</p></div>
+<div class="glass card"><h3>Skript Development</h3><p>Custom systems, GUIs and gameplay mechanics.</p></div>
+<div class="glass card"><h3>Plugin Configuration</h3><p>Setup, balancing and permissions management.</p></div>
+</div>
+</section>
+
+<section id="projects">
+<h2 class="title">Featured Projects</h2>
+<div class="grid">
+<div class="glass card"><h3>Axyron FFA</h3><p>Diasmp Ffa with custom Weapons.</p></div>
+<div class="glass card"><h3>FFA Arena</h3><p>Competitive PvP experience with custom mechanics.</p></div>
+<div class="glass card"><h3>Custom Economy</h3><p>Progression, shops and balancing systems.</p></div>
+</div>
+</section>
+
+<section>
+<h2 class="title">Favorite Track</h2>
+<div class="glass music">
+<iframe style="border-radius:12px" src="https://open.spotify.com/embed/track/41P6Tnd8KIHqON0QIydx6a" width="100%" height="152" frameborder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe>
+</div>
+</section>
+
+<section id="contact">
+<h2 class="title">Contact</h2>
+<div class="grid">
+<div class="glass card">
+<h3>Discord</h3>
+<p>Kyusushi12</p>
+</div>
+</div>
+</section>
+
+<footer>© 2026 Kyusushi. Not affiliated with Mojang Studios or Microsoft.</footer>
+
+<script>
+const words=["Minecraft Developer","Skript Developer","Server Optimizer","Plugin Configurator"];
+let i=0;
+setInterval(()=>{
+document.getElementById("typing").textContent=words[i++%words.length];
+},2000);
+</script>
+</body>
+  </html>
